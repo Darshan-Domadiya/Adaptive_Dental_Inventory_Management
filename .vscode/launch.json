@@ -1,0 +1,30 @@
+{
+    "configurations": [
+    
+        {
+            "type": "java",
+            "name": "AdaptiveDentalInventoryManagementSystemApplication",
+            "request": "launch",
+            "mainClass": "com.inventory.management.AdaptiveDentalInventoryManagementSystemApplication",
+            "projectName": "dental-inventory-management"
+        },
+        {
+            "args": [
+                "-u",
+                "tdd",
+                "--timeout",
+                "999999",
+                "--colors",
+                "${workspaceFolder}/test"
+            ],
+            "internalConsoleOptions": "openOnSessionStart",
+            "name": "Mocha Tests",
+            "program": "${workspaceFolder}/node_modules/mocha/bin/_mocha",
+            "request": "launch",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "node"
+        }
+    ]
+}
